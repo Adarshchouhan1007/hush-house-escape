@@ -29,7 +29,7 @@ var r,o,i="function"==typeof Symbol?Symbol:{},a=i.iterator||"@@iterator",u=i.toS
    *
    * https://github.com/Joe12387/detectIncognito
    *
-   * MIT License
+ 
    *
    * Copyright (c) 2021 - 2025 Joe Rutkowski <Joe@dreggle.com>
    *
