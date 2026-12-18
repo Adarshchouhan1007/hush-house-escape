@@ -1,0 +1,26 @@
+HUSH HOUSE + SAFE STEPS - saved files (renamed by content)
+
+GAME PAGES
+hush-house-3d-horror-game-frame.html        <- the playable 3D horror game (Three.js)  [was saved_resource_3_.html]
+hush-house-3d-horror-game-viewer-page.html  <- artifact viewer page for it       [was fe82925b-...html]
+safe-steps-2d-safety-game-frame.html        <- the playable 2D child-safety game       [was saved_resource_2_.html]
+safe-steps-2d-safety-game-viewer-page.html  <- artifact viewer page for it       [was 174d7333-...html]
+
+LIBRARY / FONT
+three-js-r128.min.js                        <- Three.js r128                            [was three_min_js.download]
+creepster-font-google-fonts.css             <- Creepster horror font (Google Fonts)     [was css2]
+
+WEBSITE UI ASSETS (not part of the games)
+app-main-styles-fonts-theme.css      [was c6a992d55-7_y6R2Id.css]
+viewer-component-styles.css          [was shared-styles-KKYaF0st.css]
+ui-shell-theme-styles.css            [was shell-parts-27da257f.css]
+sidebar-row-styles.css               [was shell-rules-22f171cb.css]
+sidebar-navigation-styles.css        [was c10ae9fc7-DTN_Nas5.css]
+chat-layout-styles.css               [was c530f488f-EpnkWYRD.css]
+artifact-frame-shell.js              [was frame-shell-C8RE_Xfa_js.download]
+artifact-frame-shared-bundle.js      [was shared-960-_nqKTcxN_js.download]
+analytics-fingerprint-tracking-script.js    [was s-122_js.download]
+
+JUNK / EMPTY
+cloudflare-challenge-stub.html              [was saved_resource.html]
+blank-empty-frame.html                      [was saved_resource_1_.html]
